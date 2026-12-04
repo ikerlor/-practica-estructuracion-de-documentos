@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="icon" href="img_original/FAVICON_FORMULARIO.png"
+type="image/png">
+
+    <head>
+<a href="index.html" title="Volver a la página principal">
+        <img src="img_original/Icono_inicio.jpg" alt="Volver al inicio" width="32" height="32">
+    </a>
+    </head>
+
+    <header>
+
+    <h1>Formulario</h1>
+    <p>En este formulario podrás decirme si te ha parecido fácil o difícil los contenidos de la web.</p>
+    </header>
+    <body>
+
+        <!--LISTA DESPLEGABLE-->
+        <label for="conceptos">Conceptos de la web</label>
+        <p>Etiquetas de texto:Las etiquetas de texto son las que nos permiten dar formato a nuestro texto, como por ejemplo el uso de las etiquetas h1,h2,h3, etc. Las cuales nos ayudan a estructurar el contenido de nuestra página. Recuerda que por cada pagina solo se puede usar un h1</p>
+        <p>Etiquetas de lista:Las etiquetas de lista son las que crean listas dentro de la página, como por ejemplo el uso de las etiquetas ul y ol, las cuales crean listas desordenadas y ordenadas usa la que mejor te venga para el caso en el que estés. Y la etiqueta li que nos permite crear cada elemento de la lista</p>
+        <p>Etiquetas de tabla:La etiqueta table nos permite crear la tabla, la etiqueta tr nos permite crear una fila, la etiqueta th nos permite crear una celda de encabezado y la etiqueta td nos permite crear una celda de datos</p>
+        <p>Etiquetas de enlace:Las etiquetas de enlaces son las que nos permiten crear enlaces dentro de nuestra página web</p>
+        <p>Etiquetas de comentarios:Las etiquetas de comentarios son las que nos permiten poner comentarios dentro de nuestro código HTML, sos cuáles no salen en la pagina web sino solo en el código</p>
+
+
+        <!--ESTO ES PARA MANDAR EL EMAIL-->
+    <section id="formulario">
+    <h2>Formulario final</h2>   
+    <form action="https://formspree.io/f/xnpvawdy" method="POST">
+  
+  
+        <div>
+               <input type="radio" id="val-dificil" name="valoracion" value="Difícil">
+                <label for="val-dificil">Difícil</label>
+                      </div>
+                <div>
+                    <input type="radio" id="val-diflarga" name="valoracion" value="Difícil no, pero un poco larga sí">
+        <label for="val-diflarga">Difícil no, pero un poco larga sí</label>
+        </div>
+
+        <div>
+            <input type="radio" id="val-normal" name="valoracion" value="Normal">
+                        <label for="val-normal">Normal</label>
+        </div>
+
+                    <div>
+                        <input type="radio" id="val-facil" name="valoracion" value="Fácil">
+                        <label for="val-facil">Fácil</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="val-pan-comido" name="valoracion" value="Pan comido">
+                        <label for="val-pan-comido">Pan comido</label>
+                    </div>
+  <br>
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Reset">
+
+    
+</body>
+<br>
+<br><br><br><br><br><br>
+<footer>Formulario - Contenido protegido por derechos de autor de Iker Lorente </footer>
+</html>
